@@ -1,0 +1,17 @@
+{
+  "name": "sbitbot",
+  "version": "1.0.0",
+  "description": "first time working with server",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "varshini",
+  "license": "ISC",
+  "keywords": [
+    "client",
+    "server",
+    "communication",
+    "data"
+  ]
+}
